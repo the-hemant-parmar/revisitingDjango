@@ -4,7 +4,6 @@ __pycache__/
 *.pyc
 
 # Local Database
-migrations
 db.sqlite3
 
 # Virtual Environment
